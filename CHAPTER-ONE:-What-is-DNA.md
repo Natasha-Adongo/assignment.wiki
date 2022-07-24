@@ -1,0 +1,3 @@
+# INTRODUCTION TO DNA #
+
+DNA, is an abbreviation of deoxyribonucleic acid, it is a complex organic chemical that is found in all living cells ie both prokaryotic and eukaryotic cells. The DNA molecule is the genetic information that transfers  hereditary traits from parents to offspring's. The chemical DNA was first discovered in 1869, but its role in genetic inheritance was not demonstrated until in 1943. In 1953 James Watson and Francis Crick, determined the structure of the DNA is a double-helix polymer. The molecule contains instructions in the form of a genetic code for the development and functioning of the organism.
