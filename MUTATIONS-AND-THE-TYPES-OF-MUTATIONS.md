@@ -17,3 +17,12 @@ Loss or gain of whole chromosomes results in a condition called **aneuploidy**. 
 
 CLASS OF MUTATION | TYPE OF MUTATION | DESCRIPTION | HUMAN DISEASE LINKED TO THE MUTATION 
 ------------------|------------------|-------------|-------------------------------------
+POINT MUTATIONS | Substitution | One base is incorrectly added and replaces the other in the corresponding position | Sickle cell anemia
+POINT MUTATIONS | Insertions | One or more extra nucleotides are inserted into replicating DNA, often resulting in a frameshift | One form of beta-thalassemia
+POINT MUTATIONS | Deletions | One or more nucleotides is "skipped" during replication or otherwise excised, often resulting in a frameshift |Cystic fibrosis
+CHROMOSOMAL MUTATIONS | Duplication | A region of a chromosome is repeated, resulting in an increase in dosage from the genes in that region | some types of cancers
+CHROMOSOMAL MUTATIONS | Inversion |  One region of a chromosome is flipped and reinserted | Opitz-Kaveggia syndrome
+CHROMOSOMAL MUTATIONS | Deletions | A region of a chromosome is lost, resulting in the absence of all the genes in that area | Cri du chat syndrome
+CHROMOSOMAL MUTATIONS | Translocations | A region from one chromosome is aberrantly attached to another chromosome | One form of leukemia
+COPY NUMBER VARIATIONS | Gene amplification | The number of tandem copies of a locus is increased | Some forms of breast cancer
+COPY NUMBER VARIATIONS | Expanding trinucleotide repeat | The normal number of repeated trinucleotide sequences is expanded | Fragile X syndrome, Huntington's disease
