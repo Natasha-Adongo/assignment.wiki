@@ -1,5 +1,6 @@
 # INTRODUCTION #
-The central dogma of molecular biology. Coined by Francis Crick. And in his own words, "I called this idea the central dogma, for two reasons, I suspect. I had already used the obvious word hypothesis in the sequence hypothesis, and in addition I wanted to suggest that this new assumption was more central and more powerful."
+The central dogma of molecular biology. Coined by Francis Crick. And in his own words, 
+>"I called this idea the central dogma, for two reasons, I suspect. I had already used the obvious word hypothesis in the sequence hypothesis, and in addition I wanted to suggest that this new assumption was more central and more powerful."
 
 ## WHAT DOES IT MEAN ##
 The central dogma of molecular biology is a theory stating that genetic information flows only in one direction, from DNA, to RNA, to protein, or RNA directly to protein.
