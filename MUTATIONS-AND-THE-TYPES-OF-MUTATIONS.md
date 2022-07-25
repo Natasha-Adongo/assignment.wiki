@@ -2,6 +2,8 @@
 
 A mutation is a change in a genetic sequence. Mutations include changes as small as the substitution of a single DNA building block, or nucleotide base, with another nucleotide base. Meanwhile, larger mutations can affect many genes on a chromosome. Along with substitutions, mutations can also be caused by insertions, deletions, or duplication of DNA sequences.
 
+## TYPES OF MUTATIONS ##
+
 Some mutations are hereditary because they are passed down to an offspring from a parent carrying a mutation through the **germ line**, meaning through an egg or sperm cell carrying the mutation. There are also nonhereditary mutations that occur in cells outside of the germ line, which are called **somatic mutations**. Mutations can be introduced due to mistakes made during DNA replication or due to exposure to mutagens, which are chemical and environmental agents that can introduce mutations in the DNA sequence, such as ultraviolet light. Some mutations do not result in changes in the amino acid sequence of the encoded protein and can be described as **silent mutations**. Other mutations result in abnormal protein products. Mutations can introduce new alleles into a population of organisms and increase the population's genetic variation.
 A change in the DNA sequence of a gene’s regulatory region can adversely affect the timing and availability of the gene’s protein and also lead to serious cellular malfunction. On the other hand, many mutations are silent, showing no obvious effect at the functional level. Some silent mutations are in the DNA between genes, or they are of a type that results in no significant amino acid changes.
 
@@ -11,3 +13,7 @@ Mutations that span more than one gene are called **chromosomal mutations** beca
 
 Loss or gain of whole chromosomes results in a condition called **aneuploidy**. One familiar result of **aneuploidy** is Down syndrome , a chromosomal disorder in which humans are born with an extra chromosome 21 (and hence bear three copies of that chromosome instead of the usual two). Another type of chromosome mutation is the gain or loss of whole chromosome sets. Gain of sets results in **polyploidy** —that is, the presence of three, four, or more chromosome sets instead of the usual two.**Polyploidy**has been a significant force in the evolution of new species of plants and animals.
 
+**TYPES OF MUTATIONS AND THEIR IMPACTS**
+
+CLASS OF MUTATION | TYPE OF MUTATION | DESCRIPTION | HUMAN DISEASE LINKED TO THE MUTATION 
+------------------|------------------|-------------|-------------------------------------
