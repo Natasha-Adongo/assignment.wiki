@@ -6,7 +6,7 @@ It also important to note that unlike DNA that is usually double stranded most R
 
 ![image](https://user-images.githubusercontent.com/109069282/180657032-9b4d856f-4ba6-4283-aeb1-d0e07e44ca23.png)
 
-### Discussion on the differences  between RNA and DNA ###
+### Discussion on other differences  between RNA and DNA ###
 
 1. _Difference based on location_
 DNA is either located in the nucleus or mitochondria while RNA is mostly located in nucleus, ribosome or cytoplasm of the cell. The location of the sequences dictates the function the play in protein synthesis and the development of the organism.
@@ -16,6 +16,15 @@ DNA replicates on its on ie it is self replicating, RNA does not replicate on it
 
 3. _Function_
 The function of the DNA is the transmission of genetic information, it acts a medium for storing genetic information long-term. RNA is critical for transmission of genetic information for protein synthesis from the ribosome.
+ 
+4. _Structural features_
+DNA molecule is double stranded molecule while RNA is a single stranded molecule.
+
+5. _Reactivity_
+ A DNA molecule is highly stable in alkaline condition. The stability of the DNA molecule in alkaline conditions is attributed to its lack of the hydroxyl group the 2' of each sugar group this makes it less reactive. RNA on the other hand are unstable in alkaline conditions they have the hydroxyl sugar group thus more reactive.
+
+ 6. _Ultraviolet damage_
+DNA is susceptible to uv damage while RNA is fairly resistant to uv compared to DNA
 
 ## TYPES OF RNA ##
 1. tRNA– The transfer RNA or the tRNA carries amino acids to ribosomes while translation
